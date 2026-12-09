@@ -399,30 +399,30 @@
           "name": "DOX Dodo"
         }
       ]
-    }
-  ]
-},
-{
-  "dinoType": "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP",
-  "chanceToProduce": 1,
-  "produces": [
+    },
     {
-      "intervalSeconds": 10,
-      "itemSelectMode": 0,
-      "items": [
+      "dinoType": "/Game/PrimalEarth/Dinos/Dodo/Dodo_Character_BP.Dodo_Character_BP",
+      "chanceToProduce": 1,
+      "produces": [
         {
-          "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard",
-          "maxQuantityPerCycle": 0,
-          "maxQuantityInTerminal": 0,
-          "quantityPerDino": 5,
-          "alternateSelectMode": 0,
-          "alternateItemsChance": 0,
-          "alternateItems": [],
-          "comsumesSelectMode": 0,
-          "consumesItemsChance": 0,
-          "consumesItems": []
+          "intervalSeconds": 10,
+          "itemSelectMode": 0,
+          "items": [
+            {
+              "bpPath": "/Game/PrimalEarth/CoreBlueprints/Resources/PrimalItemResource_ElementShard.PrimalItemResource_ElementShard",
+              "maxQuantityPerCycle": 0,
+              "maxQuantityInTerminal": 0,
+              "quantityPerDino": 5,
+              "alternateSelectMode": 0,
+              "alternateItemsChance": 0,
+              "alternateItems": [],
+              "comsumesSelectMode": 0,
+              "consumesItemsChance": 0,
+              "consumesItems": []
+            }
+          ]
         }
       ]
     }
   ]
-},
+}
